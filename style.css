@@ -79,4 +79,4 @@ footer{background:var(--green-deep);color:#C9D9CE;padding:2.5rem 0 3rem;font-siz
 footer strong{color:#F3F6F1;font-family:var(--serif);font-size:1.15rem}
 @media(prefers-reduced-motion:reduce){.hero::before{animation:none}html{scroll-behavior:auto}}
 
-.credit{opacity:.6;font-size:.85rem;text-align:center;max-width:none}
+.credit{opacity:.6;font-size:.85rem;text-align:center;max-width:none;margin-top:4rem}
