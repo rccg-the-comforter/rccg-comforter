@@ -71,9 +71,9 @@ h2{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:1.25rem}
 @media(min-width:800px){.visit{grid-template-columns:1fr 1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.6rem}
 .card h3{font-size:1.4rem;margin-bottom:.6rem}
-.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem 1rem}
 .card dt{color:var(--muted)}
-.card dd{margin:0;font-weight:500}
+.card dd{margin:0;font-weight:500;overflow-wrap:anywhere}
 
 footer{background:var(--green-deep);color:#C9D9CE;padding:2.5rem 0 3rem;font-size:.95rem}
 footer strong{color:#F3F6F1;font-family:var(--serif);font-size:1.15rem}
