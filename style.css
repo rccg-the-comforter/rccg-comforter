@@ -220,3 +220,11 @@ html{scroll-padding-top:7rem}
   .nav nav a.nav-join{padding:.5rem .9rem}
 }
 @media(min-width:901px) and (max-width:1180px){.nav .wrap{flex-wrap:nowrap}}
+
+/* full-width layout: content spreads with the screen */
+.wrap{max-width:none;padding-left:clamp(1.25rem,4vw,3.5rem);padding-right:clamp(1.25rem,4vw,3.5rem)}
+
+/* very large screens (TVs): centered, bounded, slightly larger text */
+.wrap{max-width:1600px;margin-left:auto;margin-right:auto}
+@media(min-width:1700px){html{font-size:112.5%}}
+@media(min-width:2400px){html{font-size:125%}}
