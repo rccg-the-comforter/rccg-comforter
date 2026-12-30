@@ -131,7 +131,7 @@ html{scroll-padding-top:7rem}
 .menu nav a.m-join{justify-self:start;background:#E3B454;color:#10261B;font:600 1.1rem var(--sans);padding:.8rem 1.6rem;border-radius:999px;margin-top:.5rem}
 .menu nav a.m-join:hover{color:#10261B;filter:brightness(1.08)}
 .menu-close{position:absolute;top:1.25rem;right:1.25rem;background:none;border:2px solid #E3B454;color:#F3F6F1;font-size:2rem;line-height:1;width:3rem;height:3rem;border-radius:50%;cursor:pointer}
-@media(max-width:1100px){
+@media(max-width:900px){
   .nav nav{display:none}
   .menu-btn{display:inline-block;flex:none;background:none;border:2px solid var(--gold);color:var(--ink);font:600 .95rem var(--sans);padding:.5rem 1rem;border-radius:999px;cursor:pointer}
 }
@@ -208,3 +208,15 @@ html{scroll-padding-top:7rem}
 /* link buttons use the full page width */
 .link-list{max-width:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* medium screens (also phones in desktop mode): keep the full header, just tighter */
+@media(min-width:901px) and (max-width:1180px){
+  .nav .wrap{gap:.75rem 1rem}
+  .brand{font-size:1.05rem;gap:.7rem;min-width:0}
+  .brand img{width:52px;height:52px}
+  .brand small{font-size:.7rem}
+  .nav nav{gap:.9rem}
+  .nav nav>a,.has-sub>a{font-size:.95rem}
+  .nav nav a.nav-join{padding:.5rem .9rem}
+}
+@media(min-width:901px) and (max-width:1180px){.nav .wrap{flex-wrap:nowrap}}
