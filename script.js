@@ -45,11 +45,14 @@ document.querySelectorAll('.sub-form').forEach(form => {
     btn.disabled = true;
     msg.textContent = 'Subscribing...';
     try {
-      const r = await fetch(form.action, {method:'POST', body:new FormData(form), headers:{Accept:'application/json'}});
-      const d = await r.json();
-      if (d.success) { form.reset(); msg.textContent = 'Thank you! You are subscribed.'; }
-      else msg.textContent = 'Something went wrong. Please try again.';
-    } catch (err) { msg.textContent = 'Something went wrong. Please check your internet and try again.'; }
+      // no-cors: the browser sends the form and does not try to read the reply,
+      // which avoids Safari errors. It only fails if the request cannot be sent.
+      await fetch(form.action, {method:'POST', body:new FormData(form), mode:'no-cors'});
+      form.reset();
+      msg.textContent = 'Thank you! You are subscribed.';
+    } catch (err) {
+      msg.textContent = 'We could not send that. Please check your internet and try again.';
+    }
     btn.disabled = false;
   });
 });
