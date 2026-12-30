@@ -41,11 +41,15 @@ document.querySelectorAll('.sub-form').forEach(form => {
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const msg = document.querySelector('.sub-msg');
-    if (form.action.includes('YOUR_FORM_ID')) { msg.textContent = 'Subscribing is not switched on yet. Please check back soon.'; return; }
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    msg.textContent = 'Subscribing...';
     try {
       const r = await fetch(form.action, {method:'POST', body:new FormData(form), headers:{Accept:'application/json'}});
-      if (r.ok) { form.reset(); msg.textContent = 'Thank you! You are subscribed.'; }
+      const d = await r.json();
+      if (d.success) { form.reset(); msg.textContent = 'Thank you! You are subscribed.'; }
       else msg.textContent = 'Something went wrong. Please try again.';
-    } catch (err) { msg.textContent = 'Something went wrong. Please try again.'; }
+    } catch (err) { msg.textContent = 'Something went wrong. Please check your internet and try again.'; }
+    btn.disabled = false;
   });
 });

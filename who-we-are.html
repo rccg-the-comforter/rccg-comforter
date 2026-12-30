@@ -108,7 +108,11 @@
   <div class="wrap">
     <h2>Stay in the loop</h2>
     <p>Get updates on programs and what God is doing in our parish.</p>
-    <form class="sub-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+    <form class="sub-form" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="80161081-c518-4f60-a404-9e599dd3e613">
+      <input type="hidden" name="subject" value="New subscriber: RCCG The Comforter website">
+      <input type="hidden" name="from_name" value="RCCG The Comforter website">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="email" name="email" placeholder="Type your email..." aria-label="Email address" required>
       <button type="submit">Subscribe</button>
     </form>
