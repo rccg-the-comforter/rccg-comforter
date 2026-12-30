@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rccgthecomforter.vercel.app/</loc></url>
+  <url><loc>https://rccgthecomforter.vercel.app/who-we-are.html</loc></url>
+  <url><loc>https://rccgthecomforter.vercel.app/past-pastors.html</loc></url>
+  <url><loc>https://rccgthecomforter.vercel.app/programs.html</loc></url>
+  <url><loc>https://rccgthecomforter.vercel.app/give.html</loc></url>
+  <url><loc>https://rccgthecomforter.vercel.app/links.html</loc></url>
 </urlset>
