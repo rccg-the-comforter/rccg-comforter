@@ -201,3 +201,9 @@ html{scroll-padding-top:7rem}
 .mv-item p{margin:0;font:600 1.15rem/1.4 var(--sans)}
 @media(min-width:800px){.mv{grid-template-columns:1fr 1fr}}
 .fun-hero .pre{text-align:center}
+
+/* close button: always a true circle (Safari fix) */
+.menu .menu-close{-webkit-appearance:none;appearance:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:none;padding:0;margin:0;left:auto;width:48px;min-width:48px;max-width:48px;height:48px;min-height:48px;max-height:48px;aspect-ratio:1/1;border-radius:50%;font:400 1.9rem/1 var(--sans);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* link buttons use the full page width */
+.link-list{max-width:none}
