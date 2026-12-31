@@ -228,3 +228,16 @@ html{scroll-padding-top:7rem}
 .wrap{max-width:1600px;margin-left:auto;margin-right:auto}
 @media(min-width:1700px){html{font-size:112.5%}}
 @media(min-width:2400px){html{font-size:125%}}
+
+/* photo heroes */
+.hero-home{background:linear-gradient(90deg,rgba(4,14,9,.9) 0%,rgba(4,14,9,.72) 55%,rgba(4,14,9,.5) 100%),url(images/hero-home.jpg) center 62%/cover no-repeat}
+.hero-home::before{display:none}
+.hero-who{background:linear-gradient(90deg,rgba(4,14,9,.9) 0%,rgba(4,14,9,.7) 60%,rgba(4,14,9,.5) 100%),url(images/hero-who.jpg) center 55%/cover no-repeat}
+.hero-programs{background:linear-gradient(rgba(4,14,9,.78),rgba(4,14,9,.78)),url(images/hero-programs.jpg) center 58%/cover no-repeat}
+.hero-who,.hero-programs{min-height:clamp(220px,28vw,340px);display:flex;align-items:center}
+.hero-who .wrap,.hero-programs .wrap{width:100%}
+.hero-who{background-position:center,center 38%}
+
+/* final photo hero tuning (centered text) */
+.hero-who{background:linear-gradient(rgba(4,14,9,.78),rgba(4,14,9,.78)),url(images/hero-who.jpg) center 36%/cover no-repeat}
+.hero-home{background:linear-gradient(90deg,rgba(4,14,9,.9) 0%,rgba(4,14,9,.72) 55%,rgba(4,14,9,.5) 100%),url(images/hero-home.jpg) center 60%/cover no-repeat}
