@@ -241,3 +241,13 @@ html{scroll-padding-top:7rem}
 /* final photo hero tuning (centered text) */
 .hero-who{background:linear-gradient(rgba(4,14,9,.78),rgba(4,14,9,.78)),url(images/hero-who.jpg) center 36%/cover no-repeat}
 .hero-home{background:linear-gradient(90deg,rgba(4,14,9,.9) 0%,rgba(4,14,9,.72) 55%,rgba(4,14,9,.5) 100%),url(images/hero-home.jpg) center 60%/cover no-repeat}
+
+/* leaders cards */
+.leaders{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;margin-top:2rem}
+.leader{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.leader img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.leader-info{padding:1.1rem 1.2rem 1.4rem}
+.leader-info h3{font:600 1.15rem/1.3 var(--sans);margin:0 0 .45rem}
+.leader-info p{margin:0;color:var(--gold);font:600 .78rem/1.5 var(--sans);letter-spacing:.07em;text-transform:uppercase;max-width:none}
+.leaders-soon{margin-top:2rem;text-align:center;font-weight:600;color:var(--muted);max-width:none}
+@media(max-width:560px){.leaders{grid-template-columns:1fr}}
