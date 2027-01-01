@@ -289,3 +289,4 @@ html{scroll-padding-top:7rem}
 .foot-parish{display:flex;justify-content:center;margin:0 0 1rem}
 .foot-parish img{width:72px;height:72px;object-fit:contain;display:block}
 footer .copy{text-align:center}
+footer .copy{max-width:none;width:100%;text-align:center}
