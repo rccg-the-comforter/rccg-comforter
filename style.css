@@ -278,3 +278,14 @@ html{scroll-padding-top:7rem}
 .hero-home h1{max-width:16ch;font-size:clamp(2.4rem,7vw,4.6rem)}
 .welcome-pill{max-width:100%;gap:.55rem;padding:.55rem 1rem;font-size:clamp(.62rem,2.6vw,.85rem);letter-spacing:.07em}
 @media(min-width:600px){.welcome-pill{gap:.7rem;padding:.6rem 1.3rem;letter-spacing:.1em}}
+
+/* parish logo (cube) at the right end of the header */
+.parish-logo{display:flex;align-items:center;flex:none;margin-left:.4rem}
+.parish-logo img{width:56px;height:56px;object-fit:contain;display:block}
+@media(min-width:901px) and (max-width:1180px){.parish-logo img{width:44px;height:44px}.parish-logo{margin-left:0}}
+@media(max-width:900px){.parish-logo{margin-left:auto;margin-right:.1rem}.parish-logo img{width:40px;height:40px}}
+
+/* parish logo in the footer */
+.foot-parish{display:flex;justify-content:center;margin:0 0 1rem}
+.foot-parish img{width:72px;height:72px;object-fit:contain;display:block}
+footer .copy{text-align:center}
