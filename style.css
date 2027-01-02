@@ -302,3 +302,5 @@ footer .copy{max-width:none;width:100%;text-align:center}
   .menu-btn{padding:.45rem .85rem}
 }
 @media(max-width:340px){.brand img{width:36px;height:36px}.brand{gap:.5rem;font-size:.78rem}.parish-logo img{width:34px;height:34px}.nav .wrap{gap:.7rem}}
+
+.sun-note{margin:.9rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.5}
