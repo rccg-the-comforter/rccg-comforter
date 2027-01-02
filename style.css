@@ -306,3 +306,7 @@ footer .copy{max-width:none;width:100%;text-align:center}
 .sun-note{margin:.9rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.5}
 .subscribe{display:flow-root}
 footer{border-top:2px solid rgba(201,217,206,.6)}
+
+/* past pastors hero */
+.hero-pastors{background:linear-gradient(rgba(4,14,9,.8),rgba(4,14,9,.8)),url(images/hero-home.jpg) center 72%/cover no-repeat;min-height:clamp(220px,28vw,340px);display:flex;align-items:center}
+.hero-pastors .wrap{width:100%}
