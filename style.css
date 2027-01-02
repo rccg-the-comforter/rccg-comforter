@@ -305,3 +305,4 @@ footer .copy{max-width:none;width:100%;text-align:center}
 
 .sun-note{margin:.9rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.5}
 .subscribe{display:flow-root}
+footer{border-top:2px solid rgba(201,217,206,.6)}
